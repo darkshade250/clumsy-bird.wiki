@@ -27,7 +27,7 @@ _inspired by flappy bird game_
 **Team member 3**
 
 [[images/WhatsApp Image 2020-09-20 at 3.28.00 PM.jpeg]]
- >Name: Darrell Lai Vui Kiat
+ >Name: Darrell Lai Vui Kiat (Computer Science)
  
  >Email:101209714@students.swinburne.edu.my
  
