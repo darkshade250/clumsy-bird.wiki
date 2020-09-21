@@ -41,6 +41,10 @@ _inspired by flappy bird game_
 This game is inspired by the game flappy bird. Flappy Bird is a mobile game developed by Vietnamese video game artist and programmer Dong Nguyen, under his game development company dotGears. The game is a side-scroller where the player controls a bird, attempting to fly between columns of green pipes without hitting them. The game has then been removed and this clumsy bird is a clone of the game flappy bird created for fans who still wishes to play them!
 
 ## Game screens and flow
+[[images/flowchart.PNG]]
+
+The flow of the game is based on this format
+
 [[images/homescreen.PNG]]
 
 This is the game home screen, it gives player instruction on how to start the game and how to mute the game.
