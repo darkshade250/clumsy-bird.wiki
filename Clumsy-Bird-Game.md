@@ -43,8 +43,9 @@ This game is inspired by the game flappy bird. Flappy Bird is a mobile game deve
 ## Game screens and flow
 [[images/flowchart.PNG]]
 
-The flow of the game is based on this format
+The flow of the game is based on this format. 
 
+## User Interface
 [[images/homescreen.PNG]]
 
 This is the game home screen, it gives player instruction on how to start the game and how to mute the game.
@@ -58,5 +59,6 @@ This is the ready stage of the game. Giving player some time to ready before the
 The game starts from here and player need to click left click or space bar to and avoid by getting hit on the pipe.
 
 [[images/gameover.PNG]]
+
 When the game is over, it will show the final score and high score of the player.
 
