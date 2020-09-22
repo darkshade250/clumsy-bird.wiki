@@ -63,4 +63,5 @@ The game starts from here and player need to click left click or space bar to an
 When the game is over, it will show the final score and high score of the player.
 
 ## Gameplay
+[[images/backgroundpic.PNG]]
 
