@@ -63,5 +63,39 @@ The game starts from here and player need to click left click or space bar to an
 When the game is over, it will show the final score and high score of the player.
 
 ## Gameplay
+The Clumsy bird is basically a game where player controls the bird, which moves persistently to the right.
+
+> Rules
+- Start the game by pressing space or click left mouse button.
+- Press space or click left mouse button for the bird to move upwards.
+- Do not press anything for the bird to go downwards.
+- Press m button to mute the sound
+- One point will be awarded for any successful pass through a pair of pipes.
+- The player loses when the bird hits the pipes or drop to the ground.
+
+> Mechanics
+- There will be background music when the games started.
+- When the loser lose the game, it will show out the highest steps achieve before and present steps of the player.
+- There will be music of the bird moving upwards.
+- There will be music when the bird hits the pipe or fall to the ground.
+
+> Images used by the user
+[[images/backgroundpic.PNG]]
+
+## Assets
+Images and sounds used 
+- bird image
+- background image
+- word font
+- move upward sound
+- hit sound
+- fail sound 
+- pass pipe sound
+- background music
+- game over logo
+- square background for game logo
+- animated ground image
+- new notification image when user reach new high score
+- pipe image
 
 
