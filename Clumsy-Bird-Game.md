@@ -64,4 +64,3 @@ When the game is over, it will show the final score and high score of the player
 
 ## Gameplay
 
-
